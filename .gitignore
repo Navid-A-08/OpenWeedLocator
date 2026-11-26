@@ -229,3 +229,8 @@ benchmarks/results/*.png
 
 /CHANGELOG.md
 /controller/setup/BENCH_TEST.md
+
+# Fork evaluation: datasets and local reports (images must never be committed)
+/data/
+eval/results/
+eval/output/

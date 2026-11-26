@@ -16,6 +16,19 @@ OWL is a camera-based weed detection system based on the Raspberry Pi that uses 
 [**Website**](https://www.openweedlocator.org) | [**Documentation**](https://docs.openweedlocator.org) | [**Community**](https://community.openweedlocator.org) | [**Newsletter**](https://openagtech.beehiiv.com/)
 
 
+**Derived project.** This repository is an official fork of [OpenWeedLocator](https://github.com/geezacoleman/OpenWeedLocator) by Guy Coleman and collaborators. It is **not** a new or independent weed-detection platform. The core colour-based detection software, hardware designs, and field-validated methods come from the upstream project.
+
+This fork is based on OpenWeedLocator **v3.27.0** (commit `2878f198ef182864874683b886b74c774153acda`).
+
+New work in this fork is added under the same MIT license, with copyright on new files held by Navid Abdollahzadeh (2026). Guy Coleman’s copyright on the original software is unchanged; see `LICENSE`.
+
+If you use this software, please cite the original papers:
+
+- Coleman, G., Salter, W. and Walsh, M. (2022). OpenWeedLocator (OWL): an open-source, low-cost device for fallow weed detection. *Scientific Reports*, 12(1), 170. https://doi.org/10.1038/s41598-021-03858-9
+- Coleman, G.R.Y., Macintyre, A., Walsh, M.J. and Salter, W.T. (2023). Investigating image-based fallow weed detection performance on *Raphanus sativus* and *Avena sativa* at speeds up to 30 km h⁻¹. *Computers and Electronics in Agriculture*, 215, 108419. https://doi.org/10.1016/j.compag.2023.108419
+
+The 2022 paper, over seven fallow transects in New South Wales, Australia, reported a mean precision of 78.8% and a mean recall of 52.2% for four colour algorithms, with no statistically significant difference between algorithms (P > 0.05). Those numbers are the original authors’ field results. They are not results from this fork, and they should not be reused as if they were.
+
 ### OWLs in Action
 
 <table>
